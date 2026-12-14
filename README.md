@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a12,50:110d2e,100:1a0533&height=220&text=Nabin%20Hamal&fontSize=72&fontColor=f0ebff&fontAlign=50&fontAlignY=42&animation=fadeIn&desc=Software%20Developer%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20AI%20Explorer&descSize=16&descAlignY=65&descAlign=50&descColor=9d7fe0"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=220&text=Nabin%20Hamal&fontSize=72&fontColor=f0ebff&fontAlign=50&fontAlignY=42&animation=fadeIn&desc=Software%20Developer%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20AI%20Explorer&descSize=16&descAlignY=65&descAlign=50&descColor=8b949e"/>
 
 </div>
 
@@ -65,7 +65,7 @@ const nabin: Developer = {
 
 <img height="160" src="https://github-readme-stats.vercel.app/api?username=nabinhamal&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0a0a1200&title_color=a78bfa&icon_color=7c3aed&text_color=c4b5fd&rank_icon=github&include_all_commits=true"/>
 &nbsp;&nbsp;
-<img height="160" src="https://github-readme-streak-stats.herokuapp.com/?user=nabinhamal&theme=midnight-purple&hide_border=true&background=0a0a1200&ring=7c3aed&fire=a78bfa&currStreakLabel=c4b5fd&sideLabels=c4b5fd"/>
+<img height="160" src="https://streak-stats.demolab.com/?user=nabinhamal&theme=midnight-purple&hide_border=true&background=0a0a1200&ring=7c3aed&fire=a78bfa&currStreakLabel=c4b5fd&sideLabels=c4b5fd"/>
 
 <br/><br/>
 
@@ -273,11 +273,14 @@ Multi-turn conversations, tool use / function calling, streaming, structured out
 
 <div align="center">
 
-![Snake](https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nabinhamal/nabinhamal/output/github-snake-dark.svg">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/nabinhamal/nabinhamal/output/github-snake.svg">
+</picture>
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0533,50:110d2e,100:0a0a12&height=100&section=footer&animation=fadeIn&fontSize=13&text=Keep%20shipping.%20Keep%20learning.&fontColor=7c3aed&fontAlignY=65"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=100&section=footer&animation=fadeIn&fontSize=13&text=Keep%20shipping.%20Keep%20learning.&fontColor=8b949e&fontAlignY=65"/>
 
 <br/>
 
