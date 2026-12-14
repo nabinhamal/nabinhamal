@@ -1,200 +1,172 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
+  <img src="assets/hero-light.png" width="100%" alt="Nabin Hamal. Software developer at Diagonal Group in Kathmandu, Nepal. Builds full-stack products with Next.js, Node.js and PostgreSQL, and wires language models into them. Open to full-stack and AI roles.">
+</picture>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0b14,100:1a0533&height=150&text=Nabin%20Hamal&fontSize=56&fontColor=f0ebff&fontAlign=50&fontAlignY=45&desc=Full-Stack%20Developer%20%C2%B7%20AI%20Builder%20%C2%B7%20Kathmandu&descSize=15&descAlignY=75&descColor=a78bfa" alt="Nabin Hamal — Full-Stack Developer, AI Builder, Kathmandu"/>
+<p>
+<a href="https://nabinhamal.com.np">Portfolio</a> &nbsp;·&nbsp;
+<a href="https://linkedin.com/in/nabinhamal">LinkedIn</a> &nbsp;·&nbsp;
+<a href="mailto:nabinhamal2@gmail.com">nabinhamal2@gmail.com</a>
+</p>
 
-<a href="https://nabinhamal.com.np">
-  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=18&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=620&lines=I+ship+production+web+apps+end+to+end.;Next.js+%C2%B7+Node.js+%C2%B7+PostgreSQL+%C2%B7+Docker;Now+building+RAG+%26+agentic+AI+products." alt="I ship production web apps end to end"/>
-</a>
+<br>
 
-<br/><br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/head-01-dark.png">
+  <img src="assets/head-01-light.png" width="100%" alt="About">
+</picture>
 
-<a href="https://nabinhamal.com.np"><b>Portfolio</b></a> &nbsp;·&nbsp;
-<a href="https://linkedin.com/in/nabinhamal"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-<a href="mailto:nabinhamal2@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
-<a href="https://github.com/nabinhamal?tab=repositories"><b>Repositories</b></a>
+I have shipped production web apps since February 2024, first as a MERN developer and now as a software developer at [Diagonal Group](https://www.diagonalhomes.com). Most of my work is the whole path: schema, API, interface, the Docker and Nginx setup it runs on, and lately the retrieval and tool-calling layer that puts a language model inside it.
 
-<br/><br/>
-
-![Open to work](https://img.shields.io/badge/Open%20to%20work-Full--Stack%20%2F%20AI%20roles-7c3aed?style=flat-square)
-![Experience](https://img.shields.io/badge/Experience-2%2B%20years%20in%20production-2a1f4d?style=flat-square)
-
-</div>
-
----
-
-### Hi, I'm Nabin 👋
-
-I'm a **Software Developer at [Diagonal Group](https://www.diagonalhomes.com)** in Kathmandu, Nepal.
-I build full-stack products with **Next.js, Node.js and PostgreSQL**, ship them with **Docker and Nginx**,
-and increasingly wire **LLMs, RAG and tool-calling agents** into real apps.
-
-- 🔨 **Building now:** remindd (React Native medicine app) · whisper · Denis AI
-- 🎯 **Looking for:** Full-Stack or AI-integrated product roles
-- 🧠 **Recently certified:** Building with the Claude API (Anthropic, 2026)
-
-<br/>
+Right now I am building **remindd**, a React Native app for medicine reminders, along with **whisper** and **Denis AI**.
 
 <table>
 <tr>
-<td align="center" width="33%"><h2>45%</h2>faster MongoDB queries<br/><sub>indexing + aggregation pipelines</sub></td>
-<td align="center" width="33%"><h2>~30%</h2>faster API responses<br/><sub>SSR optimisation + PostgreSQL tuning</sub></td>
-<td align="center" width="33%"><h2>40%+</h2>fewer network requests<br/><sub>TanStack Query caching strategies</sub></td>
+<td width="33%" valign="top"><h3>45%</h3><sub>less MongoDB query time, from targeted indexes and aggregation pipelines</sub></td>
+<td width="33%" valign="top"><h3>~30%</h3><sub>faster API responses, from SSR work and PostgreSQL query tuning</sub></td>
+<td width="33%" valign="top"><h3>40%+</h3><sub>fewer network requests, from TanStack Query caching and optimistic updates</sub></td>
 </tr>
 </table>
 
----
+<br>
 
-## Featured work
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/head-02-dark.png">
+  <img src="assets/head-02-light.png" width="100%" alt="Selected work">
+</picture>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### 🏠 [Diagonal Platform](https://www.diagonalhomes.com)
-
-<sub>REAL ESTATE MANAGEMENT · PRODUCTION</sub>
-
-Multi-tenant property platform with approval workflows, visitor analytics and a full admin dashboard. Clerk RBAC across Owner, Manager and Staff roles.
-
-<sub>`Next.js 15` `TypeScript` `MongoDB` `Prisma` `Clerk` `TanStack Query`</sub>
+<b><a href="https://www.diagonalhomes.com">Diagonal Platform</a></b><br>
+<sub>Real estate management, in production</sub>
+<p>Multi-tenant property platform with approval workflows, visitor analytics and a full admin dashboard. Clerk RBAC across Owner, Manager and Staff roles.</p>
+<sub>Next.js 15 · TypeScript · MongoDB · Prisma · Clerk · TanStack Query</sub>
 
 </td>
 <td width="50%" valign="top">
 
-#### ♻️ [CashMyCan](https://cashmycan.com.au)
-
-<sub>RECYCLING MANAGEMENT · FULL-STACK MONOREPO</sub>
-
-Real-time recycling tracking over Socket.io. Background jobs with Redis and BullMQ. Docker Compose stack with zero open inbound ports via Cloudflare Tunnels and auto SSL.
-
-<sub>`React 19` `Express v5` `PostgreSQL` `Socket.io` `BullMQ` `Docker` `Nginx`</sub>
+<b><a href="https://cashmycan.com.au">CashMyCan</a></b><br>
+<sub>Recycling management, full-stack monorepo</sub>
+<p>Real-time recycling tracking over Socket.io, background jobs on Redis and BullMQ, and a Docker Compose stack with no open inbound ports behind Cloudflare Tunnels.</p>
+<sub>React 19 · Express v5 · PostgreSQL · Socket.io · BullMQ · Docker · Nginx</sub>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-#### 🍽️ [MenuFlow](https://menuflows.vercel.app)
-
-<sub>MULTI-TENANT RESTAURANT SAAS</sub>
-
-QR menus, contactless ordering, Stripe subscription billing, real-time analytics and role-based multi-restaurant access.
-
-<sub>`Next.js` `TypeScript` `PostgreSQL` `Prisma` `Stripe` `Cloudinary`</sub>
+<b><a href="https://menuflows.vercel.app">MenuFlow</a></b><br>
+<sub>Multi-tenant restaurant SaaS</sub>
+<p>QR menus, contactless ordering, Stripe subscription billing, real-time analytics and role-based access across restaurants.</p>
+<sub>Next.js · TypeScript · PostgreSQL · Prisma · Stripe · Cloudinary</sub>
 
 </td>
 <td width="50%" valign="top">
 
-#### 📅 [Routinly](https://routinly.vercel.app)
-
-<sub>ACADEMIC SCHEDULING SAAS</sub>
-
-Rule-based engine that generates timetables from teacher availability, room constraints and department configs. 5-tier RBAC with Google OAuth and Better Auth.
-
-<sub>`Next.js` `TypeScript` `PostgreSQL` `Prisma` `Better Auth`</sub>
+<b><a href="https://routinly.vercel.app">Routinly</a></b><br>
+<sub>Academic scheduling SaaS</sub>
+<p>A rule-based engine that builds timetables from teacher availability, room constraints and department settings. Five-tier RBAC with Google OAuth and Better Auth.</p>
+<sub>Next.js · TypeScript · PostgreSQL · Prisma · Better Auth</sub>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-#### 🤖 [Denis AI](https://github.com/nabinhamal/AI)
-
-<sub>AGENTIC RAG CHATBOT · VPS DEPLOYED</sub>
-
-Autonomous tool-calling assistant: Groq LLM, Tavily web search and Pinecone RAG retrieval. Self-hosted on a VPS behind Nginx.
-
-<sub>`Node.js` `Groq` `LangChain` `Tavily` `Pinecone`</sub>
+<b><a href="https://github.com/nabinhamal/AI">Denis AI</a></b><br>
+<sub>Agentic RAG assistant, self-hosted</sub>
+<p>A tool-calling assistant that combines a Groq model, Tavily web search and Pinecone retrieval. Runs on a VPS behind Nginx.</p>
+<sub>Node.js · Groq · LangChain · Tavily · Pinecone</sub>
 
 </td>
 <td width="50%" valign="top">
 
-#### ⚡ [Aecustech](https://aecustech.com.au)
-
-<sub>CORPORATE WEBSITE · FREELANCE</sub>
-
-Performance-optimised enterprise site with GSAP scroll animations and micro-interactions, built on React 19 and Next.js.
-
-<sub>`React 19` `Next.js` `TypeScript` `GSAP` `Framer Motion`</sub>
+<b><a href="https://aecustech.com.au">Aecustech</a></b><br>
+<sub>Corporate website, freelance</sub>
+<p>A fast enterprise site with GSAP scroll animation and small interactions, built on React 19 and Next.js.</p>
+<sub>React 19 · Next.js · TypeScript · GSAP · Framer Motion</sub>
 
 </td>
 </tr>
 </table>
 
----
+<sub><a href="https://github.com/nabinhamal?tab=repositories">All repositories</a></sub>
 
-## Experience
+<br><br>
 
-**Software Developer** · [Diagonal Group](https://www.diagonalhomes.com), Lalitpur · <sub>`Apr 2025 – Present`</sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/head-03-dark.png">
+  <img src="assets/head-03-light.png" width="100%" alt="Experience">
+</picture>
 
-- Shipped full-stack features with Next.js 15 and Server Actions, shrinking client bundles through fewer API round-trips
-- Improved API response times **~30%** through SSR optimisation and PostgreSQL query tuning
-- Built property approval workflows, visitor analytics and a multi-level RBAC dashboard
-- Cut network requests **40%+** with TanStack Query cache invalidation and optimistic updates
+**Software Developer**, [Diagonal Group](https://www.diagonalhomes.com), Lalitpur
+<br><sub>Apr 2025 to now</sub>
 
-**MERN Stack Developer** · Mantrain Nepal Pvt Ltd, Bhaktapur · <sub>`Feb 2024 – Jan 2025`</sub>
+- Ship full-stack features with Next.js 15 and Server Actions, with fewer API round-trips and smaller client bundles
+- Cut API response times by about 30% through SSR work and PostgreSQL query tuning
+- Built the property approval flow, visitor analytics and a multi-level RBAC dashboard
+- Cut network requests by over 40% with TanStack Query cache invalidation and optimistic updates
 
-- Designed and maintained **20+ REST endpoints** at 99.5% production uptime
-- Cut MongoDB query execution time **45%** with targeted indexing and aggregation pipelines
-- Built reusable auth, error-handling and logging middleware across 3 services
-- Held sub-200ms response times with Redis caching and query optimisation
+**MERN Stack Developer**, Mantrain Nepal, Bhaktapur
+<br><sub>Feb 2024 to Jan 2025</sub>
 
----
+- Designed and ran more than 20 REST endpoints at 99.5% uptime
+- Cut MongoDB query time by 45% with targeted indexes and aggregation pipelines
+- Wrote shared auth, error-handling and logging middleware used by three services
+- Kept responses under 200 ms with Redis caching
 
-## Toolbox
+<br>
 
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/head-04-dark.png">
+  <img src="assets/head-04-light.png" width="100%" alt="Stack">
+</picture>
 
-<img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,express,postgres,mongodb,redis,prisma,docker,nginx,githubactions,aws,vercel,linux,git&perline=9&theme=dark" alt="TypeScript, React, Next.js, Tailwind, Node.js, Express, PostgreSQL, MongoDB, Redis, Prisma, Docker, Nginx, GitHub Actions, AWS, Vercel, Linux, Git"/>
+<table>
+<tr><td width="22%"><sub>Interface</sub></td><td>React, Next.js, TypeScript, Tailwind CSS, shadcn/ui, GSAP, Framer Motion</td></tr>
+<tr><td><sub>Mobile</sub></td><td>React Native, Expo</td></tr>
+<tr><td><sub>Server</sub></td><td>Node.js, Express, Server Actions, WebSockets, Socket.io, BullMQ</td></tr>
+<tr><td><sub>Data</sub></td><td>PostgreSQL, MongoDB, Redis, Prisma</td></tr>
+<tr><td><sub>Infrastructure</sub></td><td>Docker, Nginx, VPS, AWS, GitHub Actions, Cloudflare Tunnels</td></tr>
+<tr><td><sub>Auth and payments</sub></td><td>Clerk, Better Auth, OAuth 2.0, JWT, RBAC, Stripe</td></tr>
+<tr><td><sub>Language models</sub></td><td>Claude API, Groq, LangChain, Pinecone, RAG pipelines</td></tr>
+</table>
 
-<br/><br/>
+<sub>Certificates: Building with the Claude API, Anthropic, 2026 · Google Data Analytics Professional Certificate, Coursera, 2023</sub>
 
-<sub>
-<b>Mobile</b> React Native · Expo &nbsp;|&nbsp;
-<b>UI</b> shadcn/ui · GSAP · Framer Motion &nbsp;|&nbsp;
-<b>Auth</b> Clerk · Better Auth · OAuth 2.0 · JWT · RBAC
-<br/>
-<b>Realtime & jobs</b> WebSockets · Socket.io · BullMQ &nbsp;|&nbsp;
-<b>AI</b> Claude API · Groq · LangChain · Pinecone · RAG &nbsp;|&nbsp;
-<b>Payments & media</b> Stripe · Cloudinary
-</sub>
+<br><br>
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/head-05-dark.png">
+  <img src="assets/head-05-light.png" width="100%" alt="2026">
+</picture>
 
----
+| Goal | Status |
+|:-----|:-------|
+| Scale MenuFlow to paying clients | In progress |
+| Launch an independent SaaS product | In progress |
+| Ship a production RAG or agentic AI app | In progress |
+| Launch remindd on the App Store | In progress |
+| Contribute to open source in a meaningful way | Planned |
+| Learn ML and AI fundamentals beyond the tooling | Planned |
 
-## 2026 roadmap
+<br>
 
-| | Goal | Status |
-|:-:|:-----|:------:|
-| 🍽️ | Scale MenuFlow to paying clients | In progress |
-| 📦 | Launch an independent SaaS product | In progress |
-| 🤖 | Ship a production-grade RAG / agentic AI app | In progress |
-| 📱 | Launch remindd on the App Store | In progress |
-| 🌍 | Meaningful open-source contributions | Planned |
-| 🧠 | Deepen ML and AI fundamentals beyond tooling | Planned |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/head-06-dark.png">
+  <img src="assets/head-06-light.png" width="100%" alt="GitHub">
+</picture>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=nabinhamal&layout=compact&langs_count=8&hide_border=true&card_width=420&bg_color=070b14&title_color=9ec9ff&text_color=a9b0bf">
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nabinhamal&layout=compact&langs_count=8&hide_border=true&card_width=420&bg_color=eceae4&title_color=2b5c99&text_color=3f4757" alt="Most used languages on GitHub">
+</picture>
 
-## GitHub activity
+<br><br>
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=nabinhamal&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&bg_color=0b0b14&title_color=a78bfa&icon_color=7c3aed&text_color=c4b5fd" alt="GitHub stats"/>
-<img height="165" src="https://streak-stats.demolab.com/?user=nabinhamal&hide_border=true&background=0b0b14&ring=7c3aed&fire=a78bfa&currStreakLabel=c4b5fd&sideLabels=c4b5fd&currStreakNum=f0ebff&sideNums=f0ebff&dates=8b7fb0&stroke=2a1f4d" alt="GitHub streak"/>
-
-<br/>
-
-<img height="140" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nabinhamal&layout=compact&langs_count=6&hide_border=true&bg_color=0b0b14&title_color=a78bfa&text_color=c4b5fd" alt="Top languages"/>
-
-<br/><br/>
-
-<sub>📊 Also certified: Google Data Analytics Professional Certificate (Coursera, 2023)</sub>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=nabinhamal&color=7c3aed&style=flat-square&label=profile+views" alt="Profile views"/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0533,100:0b0b14&height=60&section=footer&text=Keep%20shipping.%20Keep%20learning.&fontSize=14&fontColor=a78bfa&fontAlignY=55" alt="Keep shipping. Keep learning."/>
-
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contact-dark.png">
+  <img src="assets/contact-light.png" width="100%" alt="Let's build something that lasts. Email nabinhamal2@gmail.com, it is the fastest way to reach me.">
+</picture>
