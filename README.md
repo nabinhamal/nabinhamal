@@ -8,16 +8,16 @@
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/nabinhamal.com.np-1a0533?style=for-the-badge&logo=vercel&logoColor=b48efe)](https://nabinhamal.com.np)&nbsp;
-[![Email](https://img.shields.io/badge/nabinhamal2%40gmail.com-1a0533?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:nabinhamal2@gmail.com)&nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1a0533?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://linkedin.com/in/nabinhamal)&nbsp;
-[![GitHub](https://img.shields.io/badge/GitHub-1a0533?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nabinhamal)
+[![Portfolio](https://img.shields.io/badge/nabinhamal.com.np-0d1117?style=for-the-badge&logo=vercel&logoColor=white)](https://nabinhamal.com.np)&nbsp;
+[![Email](https://img.shields.io/badge/nabinhamal2%40gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:nabinhamal2@gmail.com)&nbsp;
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://linkedin.com/in/nabinhamal)&nbsp;
+[![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nabinhamal)
 
 <br/>
 
-![Status](https://img.shields.io/badge/%F0%9F%9F%A2%20Open%20to%20Work-Full--Stack%20%7C%20AI%20Roles-7c3aed?style=flat-square)&nbsp;
-![Location](https://img.shields.io/badge/%F0%9F%8F%94%EF%B8%8F%20Kathmandu-Nepal-3b2d6e?style=flat-square)&nbsp;
-![Experience](https://img.shields.io/badge/%E2%9A%A1%202%2B%20Years-Production%20Experience-3b2d6e?style=flat-square)
+![Status](https://img.shields.io/badge/%F0%9F%9F%A2%20Open%20to%20Work-Full--Stack%20%7C%20AI%20Roles-30363d?style=flat-square)&nbsp;
+![Location](https://img.shields.io/badge/%F0%9F%8F%94%EF%B8%8F%20Kathmandu-Nepal-30363d?style=flat-square)&nbsp;
+![Experience](https://img.shields.io/badge/%E2%9A%A1%202%2B%20Years-Production%20Experience-30363d?style=flat-square)
 
 </div>
 
@@ -83,42 +83,42 @@ const nabin: Developer = {
 
 **Frontend**
 
-![React](https://img.shields.io/badge/React-0f0a1e?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-0f0a1e?style=for-the-badge&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-0f0a1e?style=for-the-badge&logo=typescript&logoColor=3B82F6)
-![Tailwind](https://img.shields.io/badge/Tailwind-0f0a1e?style=for-the-badge&logo=tailwind-css&logoColor=38BDF8)
-![React Native](https://img.shields.io/badge/React_Native-0f0a1e?style=for-the-badge&logo=react&logoColor=61DAFB)
-![GSAP](https://img.shields.io/badge/GSAP-0f0a1e?style=for-the-badge&logo=greensock&logoColor=88CE02)
-![Framer](https://img.shields.io/badge/Framer_Motion-0f0a1e?style=for-the-badge&logo=framer&logoColor=7C3AED)
-![shadcn](https://img.shields.io/badge/shadcn%2Fui-0f0a1e?style=for-the-badge&logo=shadcnui&logoColor=white)
+![React](https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-0d1117?style=for-the-badge&logo=next.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=3B82F6)
+![Tailwind](https://img.shields.io/badge/Tailwind-0d1117?style=for-the-badge&logo=tailwind-css&logoColor=38BDF8)
+![React Native](https://img.shields.io/badge/React_Native-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB)
+![GSAP](https://img.shields.io/badge/GSAP-0d1117?style=for-the-badge&logo=greensock&logoColor=88CE02)
+![Framer](https://img.shields.io/badge/Framer_Motion-0d1117?style=for-the-badge&logo=framer&logoColor=white)
+![shadcn](https://img.shields.io/badge/shadcn%2Fui-0d1117?style=for-the-badge&logo=shadcnui&logoColor=white)
 
 **Backend & Data**
 
-![Node.js](https://img.shields.io/badge/Node.js-0f0a1e?style=for-the-badge&logo=node.js&logoColor=4ADE80)
-![Express](https://img.shields.io/badge/Express-0f0a1e?style=for-the-badge&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0f0a1e?style=for-the-badge&logo=postgresql&logoColor=60A5FA)
-![MongoDB](https://img.shields.io/badge/MongoDB-0f0a1e?style=for-the-badge&logo=mongodb&logoColor=4ADE80)
-![Redis](https://img.shields.io/badge/Redis-0f0a1e?style=for-the-badge&logo=redis&logoColor=F87171)
-![Prisma](https://img.shields.io/badge/Prisma-0f0a1e?style=for-the-badge&logo=prisma&logoColor=A78BFA)
-![BullMQ](https://img.shields.io/badge/BullMQ-0f0a1e?style=for-the-badge&logo=redis&logoColor=F87171)
+![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=node.js&logoColor=4ADE80)
+![Express](https://img.shields.io/badge/Express-0d1117?style=for-the-badge&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=60A5FA)
+![MongoDB](https://img.shields.io/badge/MongoDB-0d1117?style=for-the-badge&logo=mongodb&logoColor=4ADE80)
+![Redis](https://img.shields.io/badge/Redis-0d1117?style=for-the-badge&logo=redis&logoColor=F87171)
+![Prisma](https://img.shields.io/badge/Prisma-0d1117?style=for-the-badge&logo=prisma&logoColor=white)
+![BullMQ](https://img.shields.io/badge/BullMQ-0d1117?style=for-the-badge&logo=redis&logoColor=F87171)
 
 **DevOps & Auth**
 
-![Docker](https://img.shields.io/badge/Docker-0f0a1e?style=for-the-badge&logo=docker&logoColor=38BDF8)
-![Nginx](https://img.shields.io/badge/Nginx-0f0a1e?style=for-the-badge&logo=nginx&logoColor=4ADE80)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0f0a1e?style=for-the-badge&logo=githubactions&logoColor=2088FF)
-![AWS](https://img.shields.io/badge/AWS-0f0a1e?style=for-the-badge&logo=amazon-aws&logoColor=FF9900)
-![Clerk](https://img.shields.io/badge/Clerk-0f0a1e?style=for-the-badge&logo=clerk&logoColor=8B5CF6)
-![JWT](https://img.shields.io/badge/JWT-0f0a1e?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=38BDF8)
+![Nginx](https://img.shields.io/badge/Nginx-0d1117?style=for-the-badge&logo=nginx&logoColor=4ADE80)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0d1117?style=for-the-badge&logo=githubactions&logoColor=2088FF)
+![AWS](https://img.shields.io/badge/AWS-0d1117?style=for-the-badge&logo=amazon-aws&logoColor=FF9900)
+![Clerk](https://img.shields.io/badge/Clerk-0d1117?style=for-the-badge&logo=clerk&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-0d1117?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 
 **AI & LLM**
 
-![Claude](https://img.shields.io/badge/Claude_API-0f0a1e?style=for-the-badge&logo=anthropic&logoColor=D4A27F)
-![Groq](https://img.shields.io/badge/Groq-0f0a1e?style=for-the-badge&logo=groq&logoColor=F5A623)
-![LangChain](https://img.shields.io/badge/LangChain-0f0a1e?style=for-the-badge&logo=langchain&logoColor=4ADE80)
-![Pinecone](https://img.shields.io/badge/Pinecone-0f0a1e?style=for-the-badge&logo=pinecone&logoColor=60A5FA)
-![Stripe](https://img.shields.io/badge/Stripe-0f0a1e?style=for-the-badge&logo=stripe&logoColor=635BFF)
-![Cloudinary](https://img.shields.io/badge/Cloudinary-0f0a1e?style=for-the-badge&logo=cloudinary&logoColor=60A5FA)
+![Claude](https://img.shields.io/badge/Claude_API-0d1117?style=for-the-badge&logo=anthropic&logoColor=D4A27F)
+![Groq](https://img.shields.io/badge/Groq-0d1117?style=for-the-badge&logo=groq&logoColor=F5A623)
+![LangChain](https://img.shields.io/badge/LangChain-0d1117?style=for-the-badge&logo=langchain&logoColor=4ADE80)
+![Pinecone](https://img.shields.io/badge/Pinecone-0d1117?style=for-the-badge&logo=pinecone&logoColor=60A5FA)
+![Stripe](https://img.shields.io/badge/Stripe-0d1117?style=for-the-badge&logo=stripe&logoColor=white)
+![Cloudinary](https://img.shields.io/badge/Cloudinary-0d1117?style=for-the-badge&logo=cloudinary&logoColor=60A5FA)
 
 </div>
 
@@ -284,6 +284,6 @@ Multi-turn conversations, tool use / function calling, streaming, structured out
 
 <br/>
 
-![Visitors](https://komarev.com/ghpvc/?username=nabinhamal&color=7c3aed&style=flat-square&label=Profile+Views)
+![Visitors](https://komarev.com/ghpvc/?username=nabinhamal&color=30363d&style=flat-square&label=Profile+Views)
 
 </div>
